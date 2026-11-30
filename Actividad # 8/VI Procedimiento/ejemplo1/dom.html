@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funcionalidad básica del DOM</title>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/dom.css">
+    <script src="js/dom.js" defer></script>
+</head>
+<body>
+    <main class="contenedor">
+        <div id="zonaDocumento">
+            <header id="encabezado">
+                <h1 id="encabezadogrande" class="highlighted">
+                    [ENCABEZADO GRANDE]<br> MODELO DE OBJETOS DHTML
+                </h1>
+                <h3 id="encabezadochico">[ENCABEZADO CHICO] FUNCIONALIDAD DE ELEMENTOS</h3>
+            </header>
+
+            <section id="contenido">
+                <article id="parrafos">
+                    <p id="para1">[Para1] El Modelo de Objetos de Documento (DOM) permite el acceso rápido y dinámico a los elementos HTML para manipularlos mediante JavaScript.</p>
+                    <p id="para2">[Para2] Para mayor información, revise la sección «JavaScript y el DOM» del <a id="link" href="https://developer.mozilla.org/es/docs/Web/API/Document_Object_Model" target="_blank" rel="noopener noreferrer">[link] Centro de recursos del DOM</a>.</p>
+                    <p id="para3">[Para3] Los siguientes botones demuestran:</p>
+                    <ul id="lista">
+                        <li id="elemento1">[Elemento1] getElementById y parentNode.</li>
+                        <li id="elemento2">[Elemento2] insertBefore y appendChild.</li>
+                        <li id="elemento3">[Elemento3] replaceChild y removeChild.</li>
+                    </ul>
+                </article>
+            </section>
+        </div>
+
+        <section class="panel-control" aria-label="Controles para manipular el documento">
+            <form id="formDOM">
+                <div class="fila">
+                    <label for="gbi">ID del elemento:</label>
+                    <input type="text" id="gbi" value="encabezadogrande">
+                    <button type="button" id="botonPorId">Obtener por ID</button>
+                </div>
+                <div class="fila">
+                    <label for="ins">Texto para insertar:</label>
+                    <input type="text" id="ins" placeholder="Nuevo párrafo antes">
+                    <button type="button" id="botonInsertar">Insertar antes</button>
+                </div>
+                <div class="fila">
+                    <label for="adjuntar">Texto del hijo:</label>
+                    <input type="text" id="adjuntar" placeholder="Nuevo nodo hijo">
+                    <button type="button" id="botonAdjuntar">Adjuntar hijo</button>
+                </div>
+                <div class="fila">
+                    <label for="reemplazar">Texto de reemplazo:</label>
+                    <input type="text" id="reemplazar" placeholder="Texto que sustituye">
+                    <button type="button" id="botonReemplazar">Reemplazar actual</button>
+                </div>
+                <div class="acciones">
+                    <button type="button" class="verde" id="botonEliminar">Eliminar actual</button>
+                    <button type="button" class="verde" id="botonPadre">Obtener padre</button>
+                </div>
+            </form>
+            <p id="estado" role="status" aria-live="polite">Elemento seleccionado: encabezadogrande.</p>
+        </section>
+    </main>
+</body>
+</html>

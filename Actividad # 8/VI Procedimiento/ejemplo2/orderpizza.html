@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordenando una pizza</title>
+    <link rel="stylesheet" href="css/pizza.css">
+    <script src="js/pizza.js" defer></script>
+</head>
+<body>
+    <main class="contenedor">
+        <header id="box">
+            <h1 id="flashlight"><span id="flash">ORDEN DE</span> <span id="light">PIZZA</span></h1>
+        </header>
+
+        <form class="demoForm" id="pizzaForm" novalidate>
+            <fieldset>
+                <legend>Tamaño e ingredientes</legend>
+
+                <div class="grupo">
+                    <span class="etiqueta">Tamaño:</span>
+                    <label><input type="radio" name="size" value="7.50" checked> Pequeña <small>$7.50</small></label>
+                    <label><input type="radio" name="size" value="12.00"> Mediana <small>$12.00</small></label>
+                    <label><input type="radio" name="size" value="16.00"> Gigante <small>$16.00</small></label>
+                    <input type="hidden" name="sz_tot" value="0.00">
+                </div>
+
+                <div class="grupo" id="pizza_toppings">
+                    <span class="etiqueta">Ingredientes:</span>
+                    <label><input type="checkbox" name="mushrooms" value="1.25"> Hongos</label>
+                    <label><input type="checkbox" name="onions" value="0.75"> Cebolla</label>
+                    <label><input type="checkbox" name="olives" value="0.50"> Aceitunas</label>
+                    <label><input type="checkbox" name="ham" value="1.50"> Jamón</label>
+                    <label><input type="checkbox" name="pepperoni" value="1.50"> Pepperoni</label>
+                    <input type="hidden" name="tops_tot" value="0.00">
+                </div>
+
+                <div class="resumen">
+                    <label for="total">Total a pagar:</label>
+                    <div class="importe"><span>$</span><input type="text" name="total" id="total" value="0.00" readonly></div>
+                </div>
+                <div class="pie-formulario">
+                    <button type="submit">Enviar pedido</button>
+                    <p class="ayuda">El cálculo es una demostración local; no envía órdenes a un restaurante.</p>
+                </div>
+            </fieldset>
+        </form>
+        <section id="confirmacion" aria-live="polite" role="status"></section>
+        <p class="regreso"><a href="../../index.html">Volver al índice de ejercicios</a></p>
+    </main>
+</body>
+</html>

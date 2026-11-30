@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constructor de formularios</title>
+    <link rel="stylesheet" href="css/form.css">
+    <script src="js/form.js" defer></script>
+</head>
+<body>
+    <main class="main_content">
+        <header class="first">
+            <img id="logo" src="img/form.svg" alt="" width="32" height="32">
+            <h1>Constructor de formularios</h1>
+        </header>
+
+        <div class="columnas">
+            <section class="two" aria-label="Controles para crear campos">
+                <h2>Campos de formulario usados con frecuencia</h2>
+                <button type="button" data-campo="nombre">Nombre</button>
+                <button type="button" data-campo="correo">Correo</button>
+                <button type="button" data-campo="contacto">Contacto</button>
+                <button type="button" data-campo="comentario">Comentario</button>
+                <button type="button" data-campo="foto">Foto</button>
+                <button type="button" id="restablecer">Restablecer</button>
+            </section>
+
+            <section class="three">
+                <h2>Formulario creado dinámicamente</h2>
+                <form id="mainform" novalidate>
+                    <div id="myForm" aria-live="polite"></div>
+                    <p id="indicacion">Selecciona un botón de la izquierda para añadir un campo.</p>
+                    <button type="submit" class="enviar">Enviar</button>
+                </form>
+                <p id="estado" role="status" aria-live="polite"></p>
+            </section>
+        </div>
+        <p class="regreso"><a href="../../index.html">Volver al índice de ejercicios</a></p>
+    </main>
+</body>
+</html>

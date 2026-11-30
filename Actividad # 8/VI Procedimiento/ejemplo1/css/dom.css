@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 36px 18px;
+    background: #f3f3f3;
+    color: #222;
+}
+
+.contenedor {
+    max-width: 820px;
+    margin: auto;
+    background: linear-gradient(#e8e8e8, #d2d2d2);
+    border: 1px solid #bcbcbc;
+    box-shadow: 0 10px 30px #00000018;
+}
+
+#encabezado {
+    padding: 0;
+}
+
+#encabezadogrande {
+    margin: 0;
+    padding: 16px 24px;
+    background: #ffd600;
+    font-size: clamp(1.5rem, 4.4vw, 2.8rem);
+    color: #f8f8f8;
+    text-align: center;
+    letter-spacing: .035em;
+    line-height: 1.2;
+    text-shadow: 3px 3px #62708e, -1px -1px #62708e;
+}
+
+#encabezadochico {
+    margin: 0;
+    padding: 14px 25px 7px;
+    font-size: clamp(1rem, 3vw, 1.7rem);
+    color: #292929;
+    text-transform: uppercase;
+}
+
+#contenido {
+    padding: 0 25px 18px;
+    font-size: .91rem;
+    line-height: 1.48;
+}
+
+#contenido p {
+    margin: 9px 0;
+}
+
+#contenido ul {
+    margin: 5px 0;
+    padding-left: 28px;
+}
+
+#contenido a {
+    color: #236bb0;
+}
+
+.highlighted:not(#encabezadogrande) {
+    outline: 2px dashed #4168d3;
+    outline-offset: 2px;
+    background: #fff7ab;
+}
+
+#encabezadogrande.highlighted {
+    outline: 3px dashed #315ed1;
+    outline-offset: -5px;
+}
+
+.panel-control {
+    padding: 15px 24px 8px;
+    border-top: 2px dashed #355fc7;
+}
+
+#formDOM {
+    max-width: 625px;
+}
+
+.fila {
+    display: grid;
+    grid-template-columns: 140px minmax(150px, 1fr) 160px;
+    gap: 9px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+label {
+    font-size: .85rem;
+    color: #354b23;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    height: 33px;
+    border: 1px solid #b3b3b3;
+    border-radius: 3px;
+    padding: 6px 9px;
+    background: #f7fff0;
+    color: #354b23;
+}
+
+button {
+    border: 0;
+    border-radius: 20px;
+    padding: 9px 13px;
+    background: linear-gradient(#8ba0df, #4f64bd);
+    color: white;
+    font-weight: bold;
+    font-size: .82rem;
+    cursor: pointer;
+    box-shadow: 0 2px 3px #0002;
+}
+
+button:hover,
+button:focus-visible {
+    filter: brightness(1.12);
+}
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+button.verde {
+    background: linear-gradient(#4cc84d, #239d2a);
+}
+
+#estado {
+    margin: 11px 0 4px;
+    font-size: .85rem;
+    color: #39465c;
+}
+
+.regreso {
+    padding: 12px 24px 20px;
+    margin: 0;
+    font-size: .85rem;
+}
+
+.regreso a {
+    color: #23549b;
+}
+
+@media (max-width: 650px) {
+    .fila {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    #contenido {
+        padding: 0 15px 15px;
+    }
+}

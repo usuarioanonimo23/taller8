@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 30px 18px;
+    color: #22394c;
+    background: #eef4f7;
+}
+
+.contenedor {
+    max-width: 970px;
+    margin: auto;
+}
+
+header {
+    background: linear-gradient(110deg, #1b7199, #3fb2ca);
+    padding: 25px 28px;
+    border-radius: 10px 10px 0 0;
+    color: white;
+}
+
+header p {
+    letter-spacing: .08em;
+    font-size: .75rem;
+    margin: 0 0 8px;
+    font-weight: bold;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+}
+
+header span {
+    color: #e0f8ff;
+}
+
+.panel {
+    background: white;
+    border: 1px solid #d7e5ec;
+    padding: 20px 25px;
+    margin-top: 17px;
+    border-radius: 8px;
+}
+
+.panel h2 {
+    margin: 0 0 19px;
+    font-size: 1.1rem;
+    color: #1c6689;
+}
+
+.controles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 220px));
+    gap: 16px;
+}
+
+.controles-edicion {
+    grid-template-columns: 170px 190px minmax(190px, 1fr);
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    font-size: .86rem;
+}
+
+.campo input {
+    width: 100%;
+    border: 1px solid #b7cbd3;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 1rem;
+}
+
+.campo input:disabled {
+    background: #ebeff2;
+}
+
+.botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    border: 0;
+    border-radius: 5px;
+    padding: 11px 18px;
+    font-weight: bold;
+    background: #1f7199;
+    color: white;
+    cursor: pointer;
+}
+
+button:last-child {
+    background: #267e52;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    background: #a6b4b8;
+}
+
+.nota {
+    font-size: .82rem;
+    color: #647481;
+}
+
+#mensaje {
+    font-size: .91rem;
+    color: #1e6687;
+    margin-bottom: 0;
+}
+
+.tabla-contenedor {
+    max-width: 100%;
+    overflow: auto;
+}
+
+#sinTabla {
+    color: #738391;
+    font-style: italic;
+}
+
+table {
+    width: 100%;
+    min-width: 320px;
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid #accad8;
+    padding: 15px 10px;
+    text-align: center;
+    overflow-wrap: anywhere;
+    background: #f4fafc;
+}
+
+tr:nth-child(even) td {
+    background: #e8f4f9;
+}
+
+td.actualizada {
+    background: #fff4bd !important;
+    outline: 2px solid #d99d16;
+    outline-offset: -2px;
+}
+
+.regreso a {
+    color: #1e688b;
+    font-size: .87rem;
+}
+
+@media (max-width: 730px) {
+    .controles,
+    .controles-edicion {
+        grid-template-columns: 1fr;
+    }
+}

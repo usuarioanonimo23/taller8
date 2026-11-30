@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creación y eliminación de nodos</title>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/estilosnode.css">
+    <script src="js/nodos.js" defer></script>
+</head>
+<body>
+    <main class="contenedor">
+        <header>
+            <h1>Creación y eliminación de nodos</h1>
+        </header>
+        <form id="formNodos">
+            <fieldset id="nodeform">
+                <legend>Manejo de nodos con el DOM</legend>
+                <label for="textArea" class="txa">Introduzca texto:</label>
+                <textarea name="textArea" id="textArea" class="textareabox" rows="5" placeholder="Escribe el texto del nuevo párrafo...">Antes de poder utilizar sus funciones, DOM transforma internamente el archivo HTML original en una estructura más fácil de manejar, formada por nodos.</textarea>
+
+                <div class="opciones" role="group" aria-label="Operación con nodos">
+                    <label><input type="radio" name="nodeAction" value="agregar" checked> Añadir nodo</label>
+                    <label><input type="radio" name="nodeAction" value="eliminar"> Eliminar nodo</label>
+                    <label><input type="radio" name="nodeAction" value="insertar"> Insertar antes de un nodo</label>
+                    <label><input type="radio" name="nodeAction" value="reemplazar"> Reemplazar nodo</label>
+                </div>
+
+                <div class="seleccion">
+                    <label for="grafCount">Párrafo número:</label>
+                    <select name="grafCount" id="grafCount" disabled>
+                        <option value="">Sin párrafos</option>
+                    </select>
+                    <button type="submit">Enviar</button>
+                </div>
+                <p class="ayuda">Para eliminar, insertar o reemplazar, selecciona primero un párrafo.</p>
+            </fieldset>
+        </form>
+        <p id="estado" role="status" aria-live="polite">Aún no hay párrafos creados.</p>
+        <section id="modificable" aria-label="Párrafos creados" hidden></section>
+        <p class="regreso"><a href="../../index.html">Volver al índice de ejercicios</a></p>
+    </main>
+</body>
+</html>

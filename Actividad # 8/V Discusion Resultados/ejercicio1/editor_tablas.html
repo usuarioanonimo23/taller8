@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor de tablas con el DOM</title>
+    <link rel="stylesheet" href="css/tablas.css">
+    <script src="js/tablas.js" defer></script>
+</head>
+<body>
+    <main class="contenedor">
+        <header>
+            <p>V. DISCUSIÓN DE RESULTADOS · EJERCICIO 1</p>
+            <h1>Editor dinámico de tablas</h1>
+            <span>Crea una tabla y cambia el texto de una celda indicando su fila y columna.</span>
+        </header>
+
+        <section class="panel" aria-labelledby="generar">
+            <h2 id="generar">1. Crear tabla</h2>
+            <div class="controles">
+                <div class="campo">
+                    <label for="filas">Número de filas</label>
+                    <input type="number" id="filas" min="1" max="30" step="1" value="3" required>
+                </div>
+                <div class="campo">
+                    <label for="columnas">Número de columnas</label>
+                    <input type="number" id="columnas" min="1" max="20" step="1" value="3" required>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel" aria-labelledby="editar">
+            <h2 id="editar">2. Editar una celda</h2>
+            <div class="controles controles-edicion">
+                <div class="campo">
+                    <label for="filaEditar">Fila que se actualizará</label>
+                    <input type="number" id="filaEditar" min="1" max="3" step="1" value="1" disabled required>
+                </div>
+                <div class="campo">
+                    <label for="columnaEditar">Columna que se actualizará</label>
+                    <input type="number" id="columnaEditar" min="1" max="3" step="1" value="1" disabled required>
+                </div>
+                <div class="campo">
+                    <label for="nuevoDato">Nuevo contenido de la celda</label>
+                    <input type="text" id="nuevoDato" placeholder="Escribe el nuevo valor" disabled>
+                </div>
+            </div>
+            <div class="botones">
+                <button type="button" id="crearTabla">Crear tabla</button>
+                <button type="button" id="actualizarCelda" disabled>Actualizar celda</button>
+            </div>
+            <p class="nota">Los valores permitidos para fila y columna se actualizan al crear la tabla.</p>
+            <p id="mensaje" role="status" aria-live="polite">Selecciona el número de filas y columnas y pulsa «Crear tabla».</p>
+        </section>
+
+        <section class="panel resultado" aria-labelledby="tituloTabla">
+            <h2 id="tituloTabla">3. Tabla generada</h2>
+            <div id="tablaContenedor" class="tabla-contenedor">
+                <p id="sinTabla">Aún no se ha generado ninguna tabla.</p>
+            </div>
+        </section>
+        <p class="regreso"><a href="../../index.html">Volver al índice de ejercicios</a></p>
+    </main>
+</body>
+</html>
